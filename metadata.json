@@ -1,0 +1,8 @@
+{
+  "name": "Jaffna Pocket",
+  "description": "Explore the sunlit Jaffna Peninsula of Sri Lanka—from Nallur Temple and Palmyra groves to the Lagoon and Dutch Fort—catching and battling native creatures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
